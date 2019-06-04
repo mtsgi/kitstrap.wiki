@@ -1,14 +1,14 @@
 kitstrapで使用可能なクラスや要素名です。
 
-## Classes
+## Classes and Elements
 
-### .kit-button
+### `.kit-button / <kit-button>`
 ボタン要素を配置します。
 - レイアウト：インライン
 - 標準色：dodgerblue
 - カーソル：1,default 
 
-### .kit-badge
+### `.kit-badge / <kit-badge>`
 バッジ要素を配置します。
 - レイアウト：インライン
 - 標準色：orange
@@ -16,9 +16,28 @@ kitstrapで使用可能なクラスや要素名です。
 
 ## Colors
 
-### .orange
-### .dodgerblue
-### .deeppink
-### .limegreen
-### .crimson
-### .green
+### `.orange`
+オレンジ色
+### `.dodgerblue`
+青色
+### `.deeppink`
+ピンク色
+### `.limegreen`
+緑色
+### `.crimson`
+紅色
+### `.green`
+緑色
+
+## Modules
+kitstrapにはいくつかのモジュールが存在します。
+
+kitstrap本体のロード後に各種モジュールをロードすることで利用できます。
+
+### cursor module
+kitstrapの独自カーソルを使用します。
+- ファイル名:kitstrap-cursor.css
+
+### font module
+Noto Sans(Google Fonts)を使用します。
+- ファイル名:kitstrap-font.css
