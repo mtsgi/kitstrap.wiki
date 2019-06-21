@@ -27,21 +27,21 @@ kitstrapで使用可能なクラスや要素名です。
 ## Colors
 
 ### `.orange`
-オレンジ色
+オレンジ色 #ffa500
 ### `.dodgerblue`
-青色
+青色 #1e90ff
 ### `.deeppink`
-ピンク色
+ピンク色 #ff1493
 ### `.limegreen`
-緑色
+緑色 #32cd32
 ### `.crimson`
-紅色
+紅色 #dc143c
 ### `.green`
-緑色
+緑色 #008000
 ### `.silver`
-銀色
-### `black`
-黒色
+銀色 #ebebeb
+### `.black`
+黒色 #353535
 
 ## Modules
 kitstrapにはいくつかのモジュールが存在します。
