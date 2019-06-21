@@ -3,6 +3,7 @@ kitstrapで使用可能なクラスや要素名です。
 ## Classes and Elements
 
 ### `.kit-button / <kit-button>`
+### `.kit-button-alt / <kit-button-alt>`
 ボタン要素を配置します。
 - レイアウト：インライン
 - 標準色：dodgerblue
