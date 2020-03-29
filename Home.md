@@ -12,6 +12,12 @@
 npm i kitstrap
 ```
 
+or `yarn add kitstrap`
+
+```js
+import "kitstrap/d/kitstrap.css";
+```
+
 ### Download
 
 - [Releases | kitstrap](https://github.com/mtsgi/kitstrap/releases)
