@@ -1,12 +1,12 @@
-## Installation
+## Get started
 
-### Using CDN
+### Start with CDN
 
 ```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/mtsgi/kitstrap@0.5/d/kitstrap.css">
 ```
 
-### Using npm
+### Start with npm
 
 ```sh
 npm i kitstrap
