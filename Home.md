@@ -34,14 +34,28 @@ These may be removed in the future.
 
 |Name|Color|
 |---|---|
-|`-orange`|#ffa500|
-|`-dodgerblue`|#1e90ff|
-|`-deeppink`|#ff1493|
-|`-limegreen`|#32cd32|
-|`-crimson`|#dc143c|
-|`-green`|#008000|
-|`-silver`|#ebebeb|
-|`-black`|#353535|
+|-orange|#ffa500|
+|-dodgerblue|#1e90ff|
+|-deeppink|#ff1493|
+|-limegreen|#32cd32|
+|-crimson|#dc143c|
+|-green|#008000|
+|-silver|#ebebeb|
+|-black|#353535|
+
+#### ↓ Added in v0.6
+
+|Name|Color|
+|---|---|
+|-beige|#f5f5dc|
+|-greenyellow|#adff2f|
+|-violet|#ee82ee|
+|-snow|#fffafa|
+|-tomato|#ff6347|
+|-lightcyan|#e0ffff|
+|-lightpink|#ffb6c1|
+|-lightblue|#add8e6|
+|-lightyellow|#ffffe0|
 
 ## Modules
 
